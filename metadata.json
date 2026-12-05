@@ -1,0 +1,6 @@
+{
+  "name": "EIGHT",
+  "description": "Isometric pixel-art survival and exploration game featuring a deterministic 512x512 procedural world with Forest, Desert, and Snow biomes, connected rivers and lakes, chunk streaming, and mobile-first touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
